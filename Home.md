@@ -1,0 +1,1 @@
+The BuddyBoss Platform Add-on is an example plugin to help developers build their own add-ons to [BuddyBoss Platform](https://github.com/buddyboss/buddyboss-platform/wiki). It provides a template for adding your own admin option sections and more.
