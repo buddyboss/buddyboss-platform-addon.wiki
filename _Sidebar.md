@@ -1,5 +1,5 @@
 **Documentation**
-* Requiring BuddyBoss Platform
+* Requiring BuddyBoss
 * Editing admin options
 * Editing admin icons
 
