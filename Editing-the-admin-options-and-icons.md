@@ -103,4 +103,20 @@ You can change this to any of the following to move the metabox into another set
 
 Both of the settings areas above are using icons that match the style of our other admin options. However you will want to replace these icons with ones that make sense for your theme.
 
-First, you will need to find the icon(s) that you will be using. Most of the icons in our admin settings come from Font Awesome SVG files, and we suggest you do the same. You will need to download a copy of all of their SVG icons from [this Font Awesome URL](https://fontawesome.com/how-to-use/on-the-web/setup/hosting-font-awesome-yourself). Click the button prompting you to 'Download Font Awesome Free for the Web'. Once you extract the downloaded ZIP file, you can find all of the SVG files that match our admin icon style in the folder `/svgs/solid`.
+First, you will need to find the icon(s) that you will be using. Most of the icons in our admin settings come from Font Awesome SVG files, and we suggest you do the same. You will need to download a copy of all of their SVG icons from [this Font Awesome URL](https://fontawesome.com/how-to-use/on-the-web/setup/hosting-font-awesome-yourself). Click the button prompting you to 'Download Font Awesome Free for the Web'. Once you extract the downloaded ZIP file, you can find all of the SVG files that match our admin icon style in the folder `/svgs/solid/`
+
+Once you pick out the icon(s) you want to use in your admin options, copy and paste those SVG files into the `/images/` directory in your plugin.
+
+Then open the file `style.css` which is loading CSS in the WordPress dashboard. Edit the paths in the below functions to reference your newly copied SVG file(s):
+
+<pre>
+.bp-admin-card.section-MYPLUGIN_addon h2:before {
+	background-image: url('images/feather.svg');
+}
+
+.bp-admin-card.section-MYPLUGIN_settings_section h2:before {
+	background-image: url('images/feather.svg');
+}
+</pre>
+
+If you just want to use a generic icon, you can reference 'tools.svg' which is already included in the `/images/` directory. You can also create your own custom icon if you prefer, but just make sure it is the same monochrome hex #333333 color as the other icons, and matches the same style. Consistent icon styles are necessary to provide for an intuitive, unified admin experience for site owners.
