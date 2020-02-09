@@ -17,7 +17,7 @@ $this->tab_name  = 'bp-addon';
 $this->tab_order = 99;
 </pre>
 
-Then, you can replace the settings to your own by editing the file `functions.php`.
+Then, you can start modifying the options in the settings by editing the file `functions.php`.
 
 If you decide to remove this settings tab, note that we are also linking to it in the plugins.php page in the WordPress dashboard. Under your plugin's name in the list, you will see a 'Settings' link that redirects to its primary settings tab. You will need to delete the below function from `functions.php`:
 
@@ -98,8 +98,6 @@ You can change this to any of the following to move the metabox into another set
 </tr>
 </tbody>
 </table>
-
-Then, you can replace the settings to your own by editing the file `functions.php`.
 
 ## Adding custom icons
 
