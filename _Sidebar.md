@@ -1,5 +1,5 @@
 **Documentation**
-* [Changing plugin name](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-your-plugin's-name)
+* [Changing plugin name](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-the-plugin's-name)
 * [Requiring BuddyBoss](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Requiring-BuddyBoss-Platform-to-activate)
 * Editing admin options
 * Editing admin icons
