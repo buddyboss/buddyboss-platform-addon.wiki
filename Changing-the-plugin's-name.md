@@ -5,6 +5,24 @@
 
 ## Plugin Name
 
+The first thing you will want to do after [forking the plugin](https://help.github.com/en/github/getting-started-with-github/fork-a-repo), is to change its name to make it your own.
+
+You will do this by editing the load file `buddyboss-platform-addon.php` and editing the intro details to match your own plugin name, plugin URI, description, author, author URI, and text domain.
+
+<pre>
+/**
+ * Plugin Name: BuddyBoss Platform Add-on
+ * Plugin URI:  https://buddyboss.com/
+ * Description: Example plugin to show developers how to add their own settings into BuddyBoss Platform.
+ * Author:      BuddyBoss
+ * Author URI:  https://buddyboss.com/
+ * Version:     1.0.0
+ * Text Domain: buddyboss-platform-addon
+ * Domain Path: /languages/
+ * License:     GPLv3 or later (license.txt)
+ */
+</pre>
+
 ## Function Names
 
 ## Text domains
