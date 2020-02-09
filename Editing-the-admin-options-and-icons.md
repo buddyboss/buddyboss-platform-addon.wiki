@@ -91,10 +91,14 @@ bp_admin_setting_friends_register_field
 bp_admin_setting_invites_register_fields
 </pre>
 
+** Network Search Settings**
+<pre>
+bp_admin_setting_search_register_fields
+</pre>
+
 <pre>
 bp_admin_setting_messages_register_fields
 bp_admin_setting_registration_register_fields
-bp_admin_setting_search_register_fields
 </pre>
 
 
