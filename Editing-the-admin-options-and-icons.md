@@ -9,6 +9,8 @@ When you activate the plugin, you will find two new settings areas in the BuddyB
 
 In the WordPress dashboard, navigate to BuddyBoss > Add-on. This is an entirely new settings area added by this plugin. You can use this to add your own primary set of options.
 
+![](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki.jpg)
+
 To change the name of the tab, you can open the file `buddyboss-addon-admin-setting.php` and then change the text 'Add-on' and the tab name 'bp-addon' found in these lines of code:
 
 <pre>
