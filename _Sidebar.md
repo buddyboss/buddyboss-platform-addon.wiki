@@ -1,6 +1,6 @@
 **Documentation**
+* Changing plugin name
 * [Requiring BuddyBoss](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Requiring-BuddyBoss-Platform-to-activate)
-* Changing names
 * Editing admin options
 * Editing admin icons
 
