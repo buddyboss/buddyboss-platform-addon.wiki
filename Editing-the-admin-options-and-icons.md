@@ -49,7 +49,7 @@ if ( ! function_exists( 'MYPLUGIN_modify_plugin_action_links' ) ) {
 
 In the WordPress dashboard, navigate to BuddyBoss > Settings > General. Scroll to the bottom and you will see a new settings metabox titled 'Add-on Settings'. This is useful for adding additional options to existing components, such as new General settings, new Profile settings, new Activity settings, and so on. The functions that create this metabox can be found in the file `functions.php`.
 
-You will see that we are hooking into the General settings are with the following hook:
+You will see that we are hooking into the General settings area with the following hook:
 <pre>
 bp_admin_setting_general_register_fields
 </pre>
