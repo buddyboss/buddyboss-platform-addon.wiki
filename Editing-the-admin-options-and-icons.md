@@ -56,10 +56,10 @@ bp_admin_setting_general_register_fields
 
 You can change this to any of the following to move the metabox into another settings tab:
 
-<table style="width: 100%">
+<table>
 <thead>
 <tr>
-<th>Section</th>
+<th>Settings Tab</th>
 <th>Hook</th>
 </tr>
 </thead>
