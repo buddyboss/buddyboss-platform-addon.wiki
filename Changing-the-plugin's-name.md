@@ -35,7 +35,7 @@ buddyboss-platform-addon.php
 
 ## Function Names
 
-You will need to give the plugin unique function and class names to match your plugin. We have made this easy for you by adding the prefix `MYPLUGIN_` in every instance that needs to be changed. You can just copy/paste a new prefix over all of these instances and you should be done. You can find all instances in the following PHP files:
+You will need to have unique function and class names to match your plugin. We have made this easy for you by adding the prefix `MYPLUGIN_` in every instance that needs to be changed. You can just copy/paste a new prefix over all of these instances and you should be done. You can find all instances in the following PHP files:
 
 <pre>
 buddyboss-addon-admin-setting.php
