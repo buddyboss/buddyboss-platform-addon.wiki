@@ -1,3 +1,7 @@
+## Table of Contents
+* [Requiring BuddyBoss Platform](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Requiring-BuddyBoss-Platform-to-activate#requiring-buddyboss-platform)
+* [Adding the requirement into an existing plugin](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Requiring-BuddyBoss-Platform-to-activate#adding-the-requirement-into-an-existing-plugin)
+
 ## Requiring BuddyBoss Platform
 The <strong>BuddyBoss Platform Add-on</strong> requires BuddyBoss Platform be enabled before it can activate, to ensure that all of the functionality it depends on is loaded. The plugin actually requires BuddyBoss Platform [version 1.2.6](https://github.com/buddyboss/buddyboss-platform/releases/tag/1.2.6) or higher to work properly, because we added new hooks into this version, which allow add-on plugins to easily insert their own options into the BuddyBoss settings area.
 
