@@ -49,7 +49,7 @@ if ( ! function_exists( 'MYPLUGIN_modify_plugin_action_links' ) ) {
 
 ## Additional Component Settings
 
-In the WordPress dashboard, navigate to BuddyBoss > Settings > General. Scroll to the bottom and you will see a new settings metabox titled 'Add-on Settings'. This is useful for adding extending our existing components with your own additional settings, such as adding to the General settings, Profile settings, Activity settings, and so on. 
+In the WordPress dashboard, navigate to BuddyBoss > Settings > General. Scroll to the bottom and you will see a new settings metabox titled 'Add-on Settings'. This is useful for extending our existing components with your own additional settings, such as adding to the General settings, Profile settings, Activity settings, and so on. 
 
 ![](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki-component-settings.jpg)
 
