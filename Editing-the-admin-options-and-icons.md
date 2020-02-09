@@ -66,10 +66,23 @@ bp_admin_setting_general_register_fields
 bp_admin_setting_xprofile_register_fields
 </pre>
 
+**Group Settings**
+<pre>
+bp_admin_setting_groups_register_fields
+</pre>
+
+**Activity Settings**
 <pre>
 bp_admin_setting_activity_register_fields
-bp_admin_setting_friends_register_fields
-bp_admin_setting_groups_register_fields
+</pre>
+
+**Media Settings**
+<pre>
+bp_admin_setting_media_register_fields
+</pre>
+
+<pre>
+bp_admin_setting_friends_register_field
 bp_admin_setting_invites_register_fields
 bp_admin_setting_media_register_fields
 bp_admin_setting_messages_register_fields
