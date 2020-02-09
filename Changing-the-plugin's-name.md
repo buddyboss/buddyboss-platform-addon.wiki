@@ -25,4 +25,4 @@ You will do this by editing the load file `buddyboss-platform-addon.php` and edi
 
 ## Function Names
 
-## Text domains
+## Text domain
