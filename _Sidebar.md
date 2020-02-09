@@ -1,7 +1,7 @@
 **Documentation**
+* [Requiring BuddyBoss](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Requiring-BuddyBoss-Platform-to-activate)
 * Editing admin options
 * Editing admin icons
-* Requiring BuddyBoss
 
 **Resources**
 * [BuddyBoss Platform](https://github.com/buddyboss/buddyboss-platform/wiki)
