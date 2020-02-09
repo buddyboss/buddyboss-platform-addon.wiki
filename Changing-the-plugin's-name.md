@@ -29,7 +29,6 @@ You will need to edit the following file and folder names to match your plugin n
 
 <pre>
 /buddyboss-platform-addon/
-buddyboss-addon-admin-setting.php
 buddyboss-platform-addon.php
 </pre>
 
