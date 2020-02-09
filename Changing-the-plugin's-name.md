@@ -23,6 +23,16 @@ You will do this by editing the load file `buddyboss-platform-addon.php` and edi
  */
 </pre>
 
+## File Names
+
+You will need to edit the following file and folder names to match your plugin naming scheme.
+
+<pre>
+/buddyboss-platform-addon/
+buddyboss-addon-admin-setting.php
+buddyboss-platform-addon.php
+</pre>
+
 ## Function Names
 
 ## Text Domain
