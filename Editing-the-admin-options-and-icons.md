@@ -81,17 +81,17 @@ bp_admin_setting_activity_register_fields
 bp_admin_setting_media_register_fields
 </pre>
 
-** Connection Settings**
+**Connection Settings**
 <pre>
 bp_admin_setting_friends_register_field
 </pre>
 
-** Email Invites Settings**
+**Email Invites Settings**
 <pre>
 bp_admin_setting_invites_register_fields
 </pre>
 
-** Network Search Settings**
+**Network Search Settings**
 <pre>
 bp_admin_setting_search_register_fields
 </pre>
