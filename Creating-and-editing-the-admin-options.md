@@ -1,4 +1,9 @@
-When you activate the plugin, you will find two newly added option settings in the BuddyBoss admin area. The first one is at _BuddyBoss > Settings > General_, and the second one is at _BuddyBoss > Add-on_.
+When you activate the plugin, you will find two newly added option settings in the BuddyBoss admin area. In this document you will learn how to modify those settings for your own plugin.
+
+## Table of Contents
+* Item
+* Item
+* Item
 
 ## Settings Section
 
@@ -15,4 +20,8 @@ $this->tab_order = 99;
 Then, you can replace the settings to your own by editing the file `functions.php`.
 
 ## Settings Sub-section
+
+In the WordPress dashboard, navigate to BuddyBoss > Settings > General. Scroll to the bottom and you will see the new settings metabox titled 'Add-on Settings'. 
+
+## Adding custom icons
 
