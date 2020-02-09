@@ -50,3 +50,10 @@ style.css
 
 
 ## Text Domain
+
+You will want to use your own text domain, for allowing all text instances in your plugin to be available for translation. The default text domain is `buddyboss-platform-addon`. You will need to edit all instances of this text domain, replacing it with your own. You can find all instances in the following files:
+
+<pre>
+buddyboss-platform-addon.php
+functions.php
+</pre>
