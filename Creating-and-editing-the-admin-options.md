@@ -1,1 +1,1 @@
-When you activate the plugin, you will find two new admin option metaboxes coming from the plugin. The first one is at _BuddyBoss->Settings->General_, and the second one is at _BuddyBoss → Add-on_.
+When you activate the plugin, you will find two new admin option metaboxes coming from the plugin. The first one is at _BuddyBoss > Settings > General_, and the second one is at _BuddyBoss > Add-on_.
