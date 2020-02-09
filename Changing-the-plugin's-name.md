@@ -43,7 +43,7 @@ buddyboss-platform-addon.php
 functions.php
 </pre>
 
-You will also need to replace the partial class name `MYPLUGIN_` in the following CSS file:
+You will also need to replace the class names including `MYPLUGIN_` in the following CSS file:
 
 <pre>
 style.css
