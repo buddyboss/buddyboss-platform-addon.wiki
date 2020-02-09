@@ -12,6 +12,16 @@ In the WordPress dashboard, navigate to BuddyBoss > Add-on. This is an entirely 
 To change the name of the tab, you can open the file `buddyboss-addon-admin-setting.php` and then change the text 'Add-on' and the tab name 'bp-addon' found in these lines of code:
 
 <pre>
+$this->tab_label = __( 'Add-on', 'buddyboss' );
+$this->tab_name  = 'bp-addon';
+$this->tab_order = 99;
+</pre>
+
+Then, you can replace the settings to your own by editing the file `functions.php`.
+
+If you decide to remove this settings tab, note that we are also linking to it on the plugins.php page in the WordPress dashboard. When you find your plugin name in the list, under it you will see a 'Settings' link that redirects to this primary settings tab. This is coming from the following function from `functions.php`:
+
+<pre>
 if ( ! function_exists( 'MYPLUGIN_modify_plugin_action_links' ) ) {
 	function MYPLUGIN_modify_plugin_action_links( $links, $file ) {
 
