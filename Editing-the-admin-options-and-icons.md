@@ -56,8 +56,12 @@ bp_admin_setting_general_register_fields
 
 You can change this to any of the following to move the metabox into another settings tab:
 
+### General Settings
 <pre>
 bp_admin_setting_general_register_fields
+</pre>
+
+<pre>
 bp_admin_setting_activity_register_fields
 bp_admin_setting_friends_register_fields
 bp_admin_setting_groups_register_fields
