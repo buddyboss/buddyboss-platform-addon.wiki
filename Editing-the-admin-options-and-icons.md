@@ -56,7 +56,7 @@ bp_admin_setting_general_register_fields
 
 You can change this to any of the following to move the metabox into another settings tab:
 
-<table>
+<table style="width: 100%">
 <thead>
 <tr>
 <th>Section</th>
@@ -98,43 +98,6 @@ You can change this to any of the following to move the metabox into another set
 </tr>
 </tbody>
 </table>
-
-**General Settings**
-<pre>
-bp_admin_setting_general_register_fields
-</pre>
-
-**Profile Settings**
-<pre>
-bp_admin_setting_xprofile_register_fields
-</pre>
-
-**Group Settings** - `bp_admin_setting_groups_register_fields`
-
-**Activity Settings**
-<pre>
-bp_admin_setting_activity_register_fields
-</pre>
-
-**Media Settings**
-<pre>
-bp_admin_setting_media_register_fields
-</pre>
-
-**Connection Settings**
-<pre>
-bp_admin_setting_friends_register_field
-</pre>
-
-**Email Invites Settings**
-<pre>
-bp_admin_setting_invites_register_fields
-</pre>
-
-**Network Search Settings**
-<pre>
-bp_admin_setting_search_register_fields
-</pre>
 
 ## Adding custom icons
 
