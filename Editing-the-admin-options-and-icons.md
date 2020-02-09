@@ -66,10 +66,7 @@ bp_admin_setting_general_register_fields
 bp_admin_setting_xprofile_register_fields
 </pre>
 
-**Group Settings**
-<pre>
-bp_admin_setting_groups_register_fields
-</pre>
+**Group Settings** - `bp_admin_setting_groups_register_fields`
 
 **Activity Settings**
 <pre>
