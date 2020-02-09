@@ -43,7 +43,7 @@ buddyboss-platform-addon.php
 functions.php
 </pre>
 
-You will also need to replace the CSS prefix `MYPLUGIN_` with your newer prefix in this CSS file:
+You will also need to replace the partial class name `MYPLUGIN_` in the following CSS file:
 
 <pre>
 style.css
