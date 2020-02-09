@@ -65,32 +65,36 @@ You can change this to any of the following to move the metabox into another set
 </thead>
 <tbody>
 <tr>
-<td>one</td>
-<td>`two`</td>
+<td>General Settings</td>
+<td>`bp_admin_setting_general_register_fields`</td>
 </tr>
 <tr>
-<td>one</td>
-<td>`two`</td>
+<td>Profile Settings</td>
+<td>`bp_admin_setting_xprofile_register_fields`</td>
 </tr>
 <tr>
-<td>one</td>
-<td>`two`</td>
+<td>Group Settings</td>
+<td>`bp_admin_setting_groups_register_fields`</td>
 </tr>
 <tr>
-<td>one</td>
-<td>`two`</td>
+<td>Activity Settings</td>
+<td>`bp_admin_setting_activity_register_fields`</td>
 </tr>
 <tr>
-<td>one</td>
-<td>`two`</td>
+<td>Media Settings</td>
+<td>`bp_admin_setting_media_register_fields`</td>
 </tr>
 <tr>
-<td>one</td>
-<td>`two`</td>
+<td>Connection Settings</td>
+<td>`bp_admin_setting_friends_register_field`</td>
 </tr>
 <tr>
-<td>one</td>
-<td>`two`</td>
+<td>Email Invites Settings</td>
+<td>`bp_admin_setting_invites_register_fields`</td>
+</tr>
+<tr>
+<td>Network Search Settings</td>
+<td>`bp_admin_setting_search_register_fields`</td>
 </tr>
 </tbody>
 </table>
