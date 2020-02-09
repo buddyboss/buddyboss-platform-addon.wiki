@@ -47,7 +47,29 @@ if ( ! function_exists( 'MYPLUGIN_modify_plugin_action_links' ) ) {
 
 ## Settings Sub-section
 
-In the WordPress dashboard, navigate to BuddyBoss > Settings > General. Scroll to the bottom and you will see the new settings metabox titled 'Add-on Settings'. 
+In the WordPress dashboard, navigate to BuddyBoss > Settings > General. Scroll to the bottom and you will see the new settings metabox titled 'Add-on Settings'. This is useful for adding additional options to existing components, such as new General settings, new Profile settings, new Activity settings, and so on. The functions that create this metabox can be found in the file `functions.php`.
+
+You will see that we are hooking into the General settings are with the following action:
+<pre>
+bp_admin_setting_general_register_fields
+</pre>
+
+You can change this to any of the following to move the metabox into another settings tab:
+
+<pre>
+bp_admin_setting_general_register_fields
+bp_admin_setting_activity_register_fields
+bp_admin_setting_friends_register_fields
+bp_admin_setting_groups_register_fields
+bp_admin_setting_invites_register_fields
+bp_admin_setting_media_register_fields
+bp_admin_setting_messages_register_fields
+bp_admin_setting_registration_register_fields
+bp_admin_setting_search_register_fields
+bp_admin_setting_xprofile_register_fields
+</pre>
+
+
 
 ## Adding custom icons
 
