@@ -12,7 +12,7 @@ $this->tab_name  = 'bp-addon';
 $this->tab_order = 99;
 </pre>
 
-Then you can replace the settings to your own, by editing the file `functions.php`.
+Then, you can replace the settings to your own by editing the file `functions.php`.
 
 ## Settings Sub-section
 
