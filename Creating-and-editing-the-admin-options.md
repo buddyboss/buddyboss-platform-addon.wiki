@@ -4,8 +4,8 @@ When you activate the plugin, you will find two newly added option settings in t
 
 In the WordPress dashboard, navigate to BuddyBoss > Add-on. This is an entirely new settings are which has been added by this plugin. You can use this to add your own primary set of options if necessary. 
 
-To change the name of the tab, you will edit the text `Add-on`,
-in the file `buddyboss-addon-admin-setting.php`.
+To change the name of the tab, you will edit the file `buddyboss-addon-admin-setting.php`.
+Change the text 'Add-on' found in the below lines of code:
 
 <pre>
 $this->tab_label = __( 'Add-on', 'buddyboss' );
