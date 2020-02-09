@@ -2,7 +2,7 @@ When you activate the plugin, you will find two new settings areas in the BuddyB
 
 ## Table of Contents
 * [Primary Settings Tab](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#primary-settings-tab)
-* [Settings Sub-section](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#settings-sub-section)
+* [Additional Component Settings](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#additional-component-settings)
 * [Adding custom icons](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#adding-custom-icons)
 
 ## Primary Settings Tab
