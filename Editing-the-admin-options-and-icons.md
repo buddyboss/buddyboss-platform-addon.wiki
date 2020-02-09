@@ -101,3 +101,6 @@ You can change this to any of the following to move the metabox into another set
 
 ## Adding custom icons
 
+Both of the settings areas above are using icons that match the style of our other admin options. However you will want to replace these icons with ones that make sense for your theme.
+
+First, you will need to find the icon(s) that you will be using. Most of the icons in our admin settings come from Font Awesome SVG files, and we suggest you do the same. You will need to download a copy of all of their SVG icons from [the Font Awesome website](https://fontawesome.com/how-to-use/on-the-web/setup/hosting-font-awesome-yourself). Click the button prompting you to 'Download Font Awesome Free for the Web'. Once you extract the downloaded ZIP file, you can find all of their SVG files in the folder `/svgs`.
