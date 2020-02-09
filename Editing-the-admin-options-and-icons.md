@@ -19,7 +19,7 @@ $this->tab_order = 99;
 
 Then, you can replace the settings to your own by editing the file `functions.php`.
 
-If you decide to remove this settings tab, note that we are also linking to it on the plugins.php page in the WordPress dashboard. When you find your plugin name in the list, under it you will see a 'Settings' link that redirects to this primary settings tab. This is coming from the following function from the file `functions.php`:
+If you decide to remove this settings tab, note that we are also linking to it at /wp-admin/plugins.php in the WordPress dashboard. When you find your plugin name in the list, under it you will see a 'Settings' link that redirects to this primary settings tab. This is coming from the following function from the file `functions.php`:
 
 <pre>
 if ( ! function_exists( 'MYPLUGIN_modify_plugin_action_links' ) ) {
