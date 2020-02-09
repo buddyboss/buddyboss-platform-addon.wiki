@@ -4,7 +4,7 @@ The <strong>BuddyBoss Platform Add-on</strong> requires BuddyBoss Platform be en
 Therefore we already include a function in the plugin to check if BuddyBoss Platform is enabled before allowing the plugin to activate. If BuddyBoss Platform is not enabled, the user will see the following message when trying to activate the add-on plugin:
 > <strong>BuddyBoss Platform Add-on</strong> requires the BuddyBoss Platform plugin to work. Please install BuddyBoss Platform first.
 
-You will want to edit this error notice to use the actual name of your plugin.
+You will want to edit this error notice to use the actual name of your plugin. This notice comes from the function `MYPLUGIN_BB_Platform_install_bb_platform_notice` in the file [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php)
 
 ## Adding the requirement into an existing plugin
 If you have an existing plugin and want to add our BuddyBoss Platform check into your plugin, you can reference code from the file [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php)
