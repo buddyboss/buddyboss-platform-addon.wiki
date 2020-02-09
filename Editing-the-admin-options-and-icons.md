@@ -61,6 +61,11 @@ You can change this to any of the following to move the metabox into another set
 bp_admin_setting_general_register_fields
 </pre>
 
+**Profile Settings**
+<pre>
+bp_admin_setting_xprofile_register_fields
+</pre>
+
 <pre>
 bp_admin_setting_activity_register_fields
 bp_admin_setting_friends_register_fields
@@ -70,7 +75,6 @@ bp_admin_setting_media_register_fields
 bp_admin_setting_messages_register_fields
 bp_admin_setting_registration_register_fields
 bp_admin_setting_search_register_fields
-bp_admin_setting_xprofile_register_fields
 </pre>
 
 
