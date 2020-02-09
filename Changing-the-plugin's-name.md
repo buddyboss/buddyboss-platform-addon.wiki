@@ -1,7 +1,8 @@
 ## Table of Contents
-* stub
-* stub
-* stub
+* [Plugin Name](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-the-plugin's-name#plugin-name)
+* [File Names](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-the-plugin's-name#file-names)
+* [Function Names](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-the-plugin's-name#function-names)
+* [Text Domain](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-the-plugin's-name#text-domain)
 
 ## Plugin Name
 
