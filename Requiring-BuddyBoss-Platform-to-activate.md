@@ -6,7 +6,7 @@ Therefore we already include a function in the plugin to check if BuddyBoss Plat
 
 You will want to edit this error notice to use the actual name of your plugin. This notice comes from file
  [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php) in this function:
-<pre>MYPLUGIN_BB_Platform_install_bb_platform_notice</[pre>
+<pre>MYPLUGIN_BB_Platform_install_bb_platform_notice</pre>
 
 ## Adding the requirement into an existing plugin
 If you have an existing plugin and want to add our BuddyBoss Platform check into your plugin, you can reference code from the file [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php)
