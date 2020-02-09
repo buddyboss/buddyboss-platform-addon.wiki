@@ -107,7 +107,7 @@ First, you will need to find the icon(s) that you will be using. Most of the ico
 
 Once you pick out the icon(s) you want to use in your admin options, copy and paste those SVG files into the `/images/` directory in your plugin.
 
-Then open the file `style.css`, used for loading CSS in the WordPress dashboard. Edit the image paths in the below functions to reference your newly copied SVG file(s):
+Then open the file `style.css`, used for loading CSS in the WordPress dashboard. Edit the background-image paths in the below functions to reference your newly copied SVG file(s):
 
 <pre>
 .bp-admin-card.section-MYPLUGIN_addon h2:before {
