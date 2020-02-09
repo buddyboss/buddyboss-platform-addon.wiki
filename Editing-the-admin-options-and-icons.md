@@ -99,6 +99,8 @@ You can change this to any of the following to move the metabox into another set
 </tbody>
 </table>
 
+Then, you can replace the settings to your own by editing the file `functions.php`.
+
 ## Adding custom icons
 
 Both of the settings areas above are using icons that match the style of our other admin options. However you will want to replace these icons with ones that make sense for your theme.
