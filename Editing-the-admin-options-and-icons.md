@@ -5,9 +5,9 @@ When you activate the plugin, you will find two new settings areas in the BuddyB
 * [Additional Component Settings](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#additional-component-settings)
 * [Adding custom icons](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#adding-custom-icons)
 
-## Primary Settings Tab
+## Integration Settings Tab
 
-In the WordPress dashboard, navigate to BuddyBoss > Settings > Add-on. This is an entirely new settings area added by this plugin. You can use this to add your own primary set of options.
+In the WordPress dashboard, navigate to BuddyBoss > Integrations > Add-on. This is an entirely new settings area added by this plugin. You can use this to add your own primary set of options.
 
 ![](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki-integration-settings.jpg)
 
