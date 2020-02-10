@@ -45,4 +45,4 @@ function MYPLUGIN_BB_Platform_install_bb_platform_notice() {
 }
 </pre>
 
-You will need to replace the function prefix `MYPLUGIN_` with the correct prefix from your plugin. You will also need to change the text 'MY PLUGIN NAME' with your plugin's name in the error notice.
+You will need to replace the function prefix `MYPLUGIN_` with the correct prefix from your plugin. You will also need to change the text `MY PLUGIN NAME` in the error notice with your plugin's actual name.
