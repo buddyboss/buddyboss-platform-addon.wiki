@@ -24,4 +24,15 @@ You will want to edit this error notice to use the actual name of your plugin. T
 <pre>MYPLUGIN_BB_Platform_update_bb_platform_notice</pre>
 
 ## Adding the requirement into an existing plugin
-If you have an existing plugin and want to add our BuddyBoss Platform check into your plugin, you can reference code from the file [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php)
+If you have an existing plugin and want to add our BuddyBoss Platform check into your plugin, you can add the below function into your plugin:
+
+<pre>
+function MYPLUGIN_BB_Platform_is_active() {
+   if ( defined( 'BP_PLATFORM_VERSION' ) && version_compare( BP_PLATFORM_VERSION,'1.2.6', '>=' ) ) {
+      return true;
+   }
+   return false;
+}
+</pre>
+
+You will need to replace the function prefix `MYPLUGIN_` with the correct prefix from your plugin. You can optionally include a minimum version of BuddyBoss Platform if required for your plugin. In the above example the minimum version is 1.2.6.
