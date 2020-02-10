@@ -45,4 +45,4 @@ function MYPLUGIN_BB_Platform_install_bb_platform_notice() {
 }
 </pre>
 
-You will need to replace the function prefix `MYPLUGIN_` with the correct prefix from your plugin. You will also need to change the text 'MY PLUGIN NAME' with your plugin's name in the error notice. You can optionally include a minimum version of BuddyBoss Platform if required for your plugin. In the above example the minimum version is 1.2.6.
+You will need to replace the function prefix `MYPLUGIN_` with the correct prefix from your plugin. You will also need to change the text 'MY PLUGIN NAME' with your plugin's name in the error notice.
