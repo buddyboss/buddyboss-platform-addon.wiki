@@ -110,7 +110,7 @@ You can change this to any of the following to move the metabox into another set
 
 ## Adding custom icons
 
-Both of the settings areas above are using icons that match the style of our other admin areas. However you will want to replace these icons with ones that make sense for your plugin.
+Icon styles are important, as they contribute to a consistent and pleasing admin experience for site owners. Both of the settings areas above are using icons that match the style of our other admin areas. However, you will want to replace these icons with ones that make sense for your plugin.
 
 First, you will need to find the icon(s) that you will be using. Most of the icons in our admin settings come from Font Awesome SVG files, and we suggest you do the same (unless your logo is the icon). You will need to download a copy of all of their SVG icons from [this Font Awesome URL](https://fontawesome.com/how-to-use/on-the-web/setup/hosting-font-awesome-yourself). Click the button prompting you to 'Download Font Awesome Free for the Web'. Once you extract the downloaded ZIP file, you will find all of the SVG files that match our admin icon style in the folder `/svgs/solid/`.
 
@@ -128,6 +128,4 @@ Then open the file `style.css`, used for loading CSS in the WordPress dashboard.
 }
 </pre>
 
-If you just want to use a generic settings icon, you can reference `tools.svg` which is already included in the `/images/` directory. You can also create your own custom icon if you prefer, but just make sure to use the same monochrome hex `#333333` color as the other icons, and to match the icon style. 
-
-If you are adding your logo as the icon, in the Integrations tab, then it is within the visual guidelines to use color in your logo icon. Icon styles are important, as they contribute to a consistent and pleasing admin experience for site owners.
+If you just want to use a generic settings icon, you can reference `tools.svg` which is already included in the `/images/` directory. You can also create your own custom icon if you prefer, but just make sure to use the same monochrome hex `#333333` color as the other icons, and to match the icon style. If you are adding your logo as the icon, in the Integrations tab, then it is recommended for you to use color in your logo icon.
