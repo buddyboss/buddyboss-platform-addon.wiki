@@ -112,9 +112,7 @@ You can change this to any of the following to move the metabox into another set
 
 Both of the settings areas above are using icons that match the style of our other admin areas. However you will want to replace these icons with ones that make sense for your plugin.
 
-First, you will need to find the icon(s) that you will be using. Most of the icons in our admin settings come from Font Awesome SVG files, and we suggest you do the same (unless you are using your logo as an icon). 
-
-You will need to download a copy of all of their SVG icons from [this Font Awesome URL](https://fontawesome.com/how-to-use/on-the-web/setup/hosting-font-awesome-yourself). Click the button prompting you to 'Download Font Awesome Free for the Web'. Once you extract the downloaded ZIP file, you will find all of the SVG files that match our admin icon style in the folder `/svgs/solid/`.
+First, you will need to find the icon(s) that you will be using. Most of the icons in our admin settings come from Font Awesome SVG files, and we suggest you do the same (unless your logo is the icon). You will need to download a copy of all of their SVG icons from [this Font Awesome URL](https://fontawesome.com/how-to-use/on-the-web/setup/hosting-font-awesome-yourself). Click the button prompting you to 'Download Font Awesome Free for the Web'. Once you extract the downloaded ZIP file, you will find all of the SVG files that match our admin icon style in the folder `/svgs/solid/`.
 
 Once you pick out the icon(s) you want to use in your admin options, copy and paste those SVG files into the `/images/` directory in your plugin.
 
