@@ -12,5 +12,12 @@ You will want to edit this error notice to use the actual name of your plugin. T
  [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php) and is found in this function:
 <pre>MYPLUGIN_BB_Platform_install_bb_platform_notice</pre>
 
+The plugin also checks to make sure the version of BuddyBoss Platform currently activated is 1.2.6 or above. If the version of BuddyBoss Platform is below the required version, the user will see the following message when trying to activate the add-on plugin:
+> <strong>BuddyBoss Platform Add-on</strong> requires BuddyBoss Platform plugin version 1.2.6 to work. Please update BuddyBoss Platform.
+
+You will want to edit this error notice to use the actual name of your plugin. This notice comes from the file
+ [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php) and is found in this function:
+<pre>MYPLUGIN_BB_Platform_update_bb_platform_notice</pre>
+
 ## Adding the requirement into an existing plugin
 If you have an existing plugin and want to add our BuddyBoss Platform check into your plugin, you can reference code from the file [buddyboss-platform-addon.php](https://github.com/buddyboss/buddyboss-platform-addon/blob/master/buddyboss-platform-addon.php)
