@@ -27,6 +27,9 @@ You will want to edit this error notice to use the actual name of your plugin. T
 If you have an existing plugin and want to add our BuddyBoss Platform check into your plugin, you can add the below function into your plugin:
 
 <pre>
+/**
+ * Require BuddyBoss Platform
+ */
 if ( ! MYPLUGIN_BB_Platform_is_active() ) {
    add_action( 'admin_notices', 'MYPLUGIN_BB_Platform_install_bb_platform_notice' );
    add_action( 'network_admin_notices', 'MYPLUGIN_BB_Platform_install_bb_platform_notice' );
