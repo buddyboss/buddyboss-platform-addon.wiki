@@ -1,7 +1,7 @@
 When you activate the plugin, you will find two new settings areas in the BuddyBoss admin area. In this document you will learn how to modify those settings for your own plugin.
 
 ## Table of Contents
-* [Primary Settings Tab](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#primary-settings-tab)
+* [Integrations Settings Tab](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#integrations-settings-tab)
 * [Additional Component Settings](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#additional-component-settings)
 * [Adding custom icons](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Editing-the-admin-options-and-icons#adding-custom-icons)
 
