@@ -39,7 +39,7 @@ function MYPLUGIN_BB_Platform_is_active() {
    return false;
 }
 function MYPLUGIN_BB_Platform_install_bb_platform_notice() {
-   echo '<div class="error fade"><p>';
+   echo '&lt;div class="error fade"&gt;<p>';
    _e('<strong>BuddyBoss Platform Add-on</strong></a> requires the BuddyBoss Platform plugin to work. Please <a href="https://buddyboss.com/platform/" target="_blank">install BuddyBoss Platform</a> first.', 'buddyboss-platform-addon');
    echo '</p></div>';
 }
