@@ -82,6 +82,10 @@ You can change this to any of the following to move the metabox into another set
 <td>`bp_admin_setting_groups_register_fields`</td>
 </tr>
 <tr>
+<td>Forum Settings</td>
+<td>`bp_admin_setting_forums_register_fields`</td>
+</tr>
+<tr>
 <td>Activity Settings</td>
 <td>`bp_admin_setting_activity_register_fields`</td>
 </tr>
