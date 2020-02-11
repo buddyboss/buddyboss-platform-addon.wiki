@@ -118,4 +118,10 @@ Then open the file `style.css`, used for loading CSS in the WordPress dashboard.
 }
 </pre>
 
-If you just want to use a generic settings icon, you can reference `tools.svg` which is already included in the `/images/` directory. You can also create your own custom icon if you prefer, but just make sure to use the same monochrome hex `#333333` color as the other icons, and to match the icon style. If you are adding your logo as the icon, in the Integrations tab, then it is recommended for you to use color in your logo icon.
+### Generic Icon
+
+If you just want to use a generic settings icon, you can reference `tools.svg` which is already included in the `/images/` directory. You can also create your own custom icon if you prefer, but just make sure to use the same monochrome hex `#333333` color as the other icons, and to match the icon style. 
+
+### Logo Icon
+
+If you are adding your logo as the icon, in the Integrations tab, then it is recommended for you to use color in your logo icon.
