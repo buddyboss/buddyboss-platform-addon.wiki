@@ -132,4 +132,4 @@ If you just want to use a generic settings icon, you can reference `tools.svg` w
 
 ### Logo Icon
 
-If you are adding your logo as the icon, in the Integrations tab, then it is recommended for you to use color in your logo icon.
+If you are using your logo as the icon, recommended for the Integrations tab, then it is expected for you to use color in your logo icon. This allows you to provide some branding with your primary options.
