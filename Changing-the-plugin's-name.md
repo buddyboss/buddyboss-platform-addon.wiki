@@ -8,7 +8,7 @@
 
 The first thing you will want to do after [forking](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) or downloading the plugin, is to change the plugin's name to make it your own, and to make sure its functions and classes do not conflict with any other plugins.
 
-You will do this by opening the file `buddyboss-platform-addon.php` and editing the intro details to match your own Plugin Name, Plugin URI, Description, Author, Author URI, and [Text Domain](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-the-plugin's-name#text-domain):
+You will start by opening the file `buddyboss-platform-addon.php` and editing the intro details to match your own Plugin Name, Plugin URI, Description, Author, Author URI, and [Text Domain](https://github.com/buddyboss/buddyboss-platform-addon/wiki/Changing-the-plugin's-name#text-domain):
 
 <pre>
 /**
