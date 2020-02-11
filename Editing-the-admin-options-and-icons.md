@@ -20,7 +20,15 @@ To change the name of the tab, you can open the file `/integration/buddyboss-int
 __( 'Add-on', 'buddyboss-platform-addon' ),
 </pre>
 
-Note that there is a 'Settings' link /wp-admin/plugins.php under the name of your plugin, which links to its Integrations tab. After changing the above function, this link will break. You will need to edit the text `add-on` from the link `admin.php?page=bp-integrations&tab=bp-add-on` in the file `/integration/buddyboss-integration.php` to fix this.
+Note that there is a 'Settings' link /wp-admin/plugins.php under the name of your plugin, which links to its Integrations tab. After changing the above function, this link will break. You will need to edit the file `/integration/buddyboss-integration.php` to fix this. Fine the following line of code:
+
+<pre>
+array(
+	'settings' =&gt; '&lt;a href="' . esc_url( bp_get_admin_url( 'admin.php?page=bp-integrations&tab=bp-add-on' ) ) . '"&gt;' . __( 'Settings', 'buddyboss-platform-addon' ) . '&lt;/a&gt;',
+)
+</pre>
+
+And then edit the text `add-on` at the end of the link `admin.php?page=bp-integrations&tab=bp-add-on` in the function, to be the same as the tab slug you defined above.
 
 ### Tab Options
 
