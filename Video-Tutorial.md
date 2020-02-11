@@ -1,1 +1,1 @@
-[![Creating Your Own Add-Ons](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/fQGr0f3CBaw "Creating Your Own Add-Ons")
+[![Creating Your Own Add-Ons](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki-integration-settings.jpg)](https://youtu.be/fQGr0f3CBaw "Creating Your Own Add-Ons")
