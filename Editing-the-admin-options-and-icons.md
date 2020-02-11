@@ -33,33 +33,7 @@ And then edit the text 'add-on' at the end of the URI `admin.php?page=bp-integra
 
 ### Tab Options
 
-Then, you can start modifying the options in the settings by editing the file `functions.php`.
-
-If you decide to remove this settings tab, note that we are also linking to it in the plugins.php page in the WordPress dashboard. Under your plugin's name in the list, you will see a 'Settings' link that redirects to its primary settings tab. You will need to delete the below function from `functions.php`:
-
-<pre>
-if ( ! function_exists( 'MYPLUGIN_modify_plugin_action_links' ) ) {
-	function MYPLUGIN_modify_plugin_action_links( $links, $file ) {
-
-		// Return normal links if not BuddyPress.
-		if ( MYPLUGIN_BB_ADDON_PLUGIN_BASENAME != $file ) {
-			return $links;
-		}
-
-		// Add a few links to the existing links array.
-		return array_merge(
-			$links,
-			array(
-				'settings' => '&lt;a href="' . esc_url( bp_get_admin_url( 'admin.php?page=bp-settings&tab=bp-addon' ) ) . '"&gt;' . __( 'Settings', 'buddyboss-platform-addon' ) . '&lt;/a&gt;',
-			)
-		);
-	}
-
-// Add link to settings page.
-	add_filter( 'plugin_action_links', 'MYPLUGIN_modify_plugin_action_links', 10, 2 );
-	add_filter( 'network_admin_plugin_action_links', 'MYPLUGIN_modify_plugin_action_links', 10, 2 );
-}
-</pre>
+Now you can start modifying the options in the Integrations tab, by editing the file `functions.php`. The default setting is just a dummy option; it is non-functional. You will want to replace it with your own set of options.
 
 ## Additional Component Settings
 
