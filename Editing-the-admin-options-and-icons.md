@@ -118,11 +118,13 @@ Then open the file `style.css`, used for loading CSS in the WordPress dashboard.
 /* Integration Tab Icon */
 .bp-admin-card.section-MYPLUGIN_settings_section h2:before {
 	background-image: url('images/feather.svg');
+	background-size: 18px 18px;
 }
 
 /* Component Settings Icon */
 .bp-admin-card.section-MYPLUGIN_addon h2:before {
-	background-image: url('images/feather.svg');	
+	background-image: url('images/feather.svg');
+	background-size: 18px 18px;
 }
 </pre>
 
@@ -132,4 +134,4 @@ If you just want to use a generic settings icon, you can reference `tools.svg` w
 
 ### Logo Icon
 
-If you are using your logo as the icon, recommended for the Integrations tab, then it is expected for you to use color in your logo icon. This allows you to provide some branding with your primary options.
+If you are using your logo as the icon, recommended for the Integrations tab, then it is expected for you to use color in your logo icon. This allows you to provide some branding with your primary options. You may need to adjust the `background-size` property in the CSS when adding a custom icon, to get it to fit properly in the circle.
