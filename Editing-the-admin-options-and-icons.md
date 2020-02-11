@@ -21,7 +21,7 @@ __( 'Add-on', 'buddyboss-platform-addon' ),
 'add-on',
 </pre>
 
-Note that there is a 'Settings' link /wp-admin/plugins.php under the name of your plugin, which links to its Integrations tab. After changing the above function, this link will break. To fix this, find the following lines of code in the same file:
+Note that there is a 'Settings' link in /wp-admin/plugins.php under the name of your plugin, which links to its Integrations tab. After changing the above function, this link will break. To fix this, find the following lines of code in the same file:
 
 <pre>
 array(
