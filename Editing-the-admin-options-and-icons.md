@@ -20,7 +20,7 @@ To change the name of the tab, you can open the file `/integration/buddyboss-int
 __( 'Add-on', 'buddyboss-platform-addon' ),
 </pre>
 
-Note that there is a 'Settings' link /wp-admin/plugins.php under the name of your plugin, which links to its Integrations tab. After changing the above function, this link will break. You will need to edit the file `/integration/buddyboss-integration.php` to fix this. Fine the following line of code:
+Note that there is a 'Settings' link /wp-admin/plugins.php under the name of your plugin, which links to its Integrations tab. After changing the above function, this link will break. To fix this, find the following lines of code in the same file:
 
 <pre>
 array(
