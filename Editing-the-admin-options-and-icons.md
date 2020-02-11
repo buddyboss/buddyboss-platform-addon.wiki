@@ -96,6 +96,38 @@ You can change this to any of the following to move the metabox into another set
 </tbody>
 </table>
 
+If you are not planning to extend our existing components with your own settings, then you should remove this metabox completely from your plugin. To do this, remove the following code from `functions.php`:
+
+<pre>
+if ( ! function_exists( 'MYPLUGIN_bp_admin_setting_general_register_fields' ) ) {
+    function MYPLUGIN_bp_admin_setting_general_register_fields( $setting ) {
+	    // Main General Settings Section
+	    $setting-&gt;add_section( 'MYPLUGIN_addon', __( 'Add-on Settings', 'buddyboss-platform-addon' ) );
+
+	    $args          = array();
+	    $setting-&gt;add_field( 'bp-enable-my-addon', __( 'My Field', 'buddyboss-platform-addon' ), 'MYPLUGIN_admin_general_setting_callback_my_addon', 'intval', $args );
+    }
+
+	add_action( 'bp_admin_setting_general_register_fields', 'MYPLUGIN_bp_admin_setting_general_register_fields' );
+}
+
+if ( ! function_exists( 'MYPLUGIN_admin_general_setting_callback_my_addon' ) ) {
+	function MYPLUGIN_admin_general_setting_callback_my_addon() {
+		?&gt;
+        &lt;input id="bp-enable-my-addon" name="bp-enable-my-addon" type="checkbox"
+               value="1" &lt;?php checked( MYPLUGIN_enable_my_addon() ); ?&gt; /&gt;
+        &lt;label for="bp-enable-my-addon"&gt;&lt;?php _e( 'Enable my option', 'buddyboss-platform-addon' ); ?&gt;&lt;/label&gt;
+		&lt;?php
+	}
+}
+
+if ( ! function_exists( 'MYPLUGIN_enable_my_addon' ) ) {
+	function MYPLUGIN_enable_my_addon( $default = false ) {
+		return (bool) apply_filters( 'MYPLUGIN_enable_my_addon', (bool) bp_get_option( 'bp-enable-my-addon', $default ) );
+	}
+}
+</pre>
+
 ## Adding custom icons
 
 Icon styles are important, as they contribute to a consistent and pleasing admin experience for site owners. Both of the settings areas above are using icons that match the style of our other admin areas. However, you will want to replace these icons with ones that make sense for your plugin.
