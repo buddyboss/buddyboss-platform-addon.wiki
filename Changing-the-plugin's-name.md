@@ -24,7 +24,7 @@ You will start by opening the file `buddyboss-platform-addon.php` and editing th
  */
 </pre>
 
-You will also need to change the plugin name 'BuddyBoss Platform Add-on' to your plugin's name, in the below function of the same file, which gives an error notice if the website is not running BuddyBoss Platform, or is running a version lower than 1.2.6.
+You will also need to change the text 'BuddyBoss Platform Add-on' to your plugin's name, in the below function of the same file, which gives an error notice if the website is not running BuddyBoss Platform, or is running a version lower than 1.2.6.
 
 <pre>
 function MYPLUGIN_BB_Platform_install_bb_platform_notice() {
