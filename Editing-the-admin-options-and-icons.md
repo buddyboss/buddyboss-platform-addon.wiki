@@ -107,12 +107,14 @@ Once you pick out the icon(s) you want to use in your admin options, copy and pa
 Then open the file `style.css`, used for loading CSS in the WordPress dashboard. Edit the background-image paths in the below functions to reference your newly copied SVG file(s):
 
 <pre>
-.bp-admin-card.section-MYPLUGIN_addon h2:before {
+/* Integration Tab Icon */
+.bp-admin-card.section-MYPLUGIN_settings_section h2:before {
 	background-image: url('images/feather.svg');
 }
 
-.bp-admin-card.section-MYPLUGIN_settings_section h2:before {
-	background-image: url('images/feather.svg');
+/* Component Settings Icon */
+.bp-admin-card.section-MYPLUGIN_addon h2:before {
+	background-image: url('images/feather.svg');	
 }
 </pre>
 
