@@ -29,7 +29,7 @@ array(
 )
 </pre>
 
-And then edit the text 'add-on' at the end of the URI `admin.php?page=bp-integrations&tab=bp-add-on` in the function, to be the same as the tab slug you defined above. So for example, if your tab slug is 'my_plugin' then the URI becomes `admin.php?page=bp-integrations&tab=bp-my_plugin`
+Then edit the text 'add-on' at the end of the URI `admin.php?page=bp-integrations&tab=bp-add-on` in the function, to be the same as the tab slug you defined above. So for example, if your tab slug is 'my_plugin' then the URI becomes `admin.php?page=bp-integrations&tab=bp-my_plugin`
 
 ### Tab Options
 
