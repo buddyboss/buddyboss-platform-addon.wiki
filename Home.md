@@ -3,3 +3,5 @@ The BuddyBoss Platform Add-on is an example plugin to help developers build thei
 This plugin requires BuddyBoss Platform [version 1.2.6](https://github.com/buddyboss/buddyboss-platform/releases/tag/1.2.6) or higher.
 
 ![](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki-integration-settings.jpg)
+
+Make sure to check out our [video tutorial on Youtube](https://youtu.be/fQGr0f3CBaw).
