@@ -13,7 +13,7 @@ In the WordPress dashboard, navigate to BuddyBoss > Integrations > Add-on. This 
 
 ![](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki-integration-settings.jpg)
 
-To change the name of the tab, you will open the file `/integration/buddyboss-integration.php` and then change the tab slug 'my-plugin' and the tab title 'Add-on' in these three lines of code:
+To change the name of the tab, you will open the file `/integration/buddyboss-integration.php` and then change the tab slug 'add-on' and the tab title 'Add-on' in these three lines of code:
 
 <pre>
 'add-on',
