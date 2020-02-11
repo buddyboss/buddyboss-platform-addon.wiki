@@ -57,4 +57,5 @@ You will need to use your own text domain, for allowing all text instances in yo
 <pre>
 buddyboss-platform-addon.php
 functions.php
+/integration/buddyboss-integration.php
 </pre>
