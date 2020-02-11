@@ -24,6 +24,22 @@ You will do this by opening the file `buddyboss-platform-addon.php` and editing 
  */
 </pre>
 
+You will also need to change the plugin name in the below function of the same file, which gives an error notice if the website is not running BuddyBoss Platform, or is running a version lower than 1.2.6.
+
+<pre>
+function MYPLUGIN_BB_Platform_install_bb_platform_notice() {
+	echo '&lt;div class="error fade"&gt;&lt;p&gt;';
+	_e('&lt;strong&gt;BuddyBoss Platform Add-on&lt;/strong&gt;&lt;/a&gt; requires the BuddyBoss Platform plugin to work. Please &lt;a href="https://buddyboss.com/platform/" target="_blank"&gt;install BuddyBoss Platform&lt;/a&gt; first.', 'buddyboss-platform-addon');
+	echo '&lt;/p&gt;&lt;/div&gt;';
+}
+
+function MYPLUGIN_BB_Platform_update_bb_platform_notice() {
+	echo '&lt;div class="error fade"&gt;&lt;p&gt;';
+	_e('&lt;strong&gt;BuddyBoss Platform Add-on&lt;/strong&gt;&lt;/a&gt; requires BuddyBoss Platform plugin version 1.2.6 or higher to work. Please update BuddyBoss Platform.', 'buddyboss-platform-addon');
+	echo '&lt;/p&gt;&lt;/div&gt;';
+}
+</pre>
+
 ## File Names
 
 You will need to edit the following file and folder names to match your plugin naming scheme:
