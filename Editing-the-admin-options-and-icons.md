@@ -96,7 +96,7 @@ You can change this to any of the following to move the metabox into another set
 </tbody>
 </table>
 
-If you are not planning to extend our existing components with your own settings, then you should remove this metabox completely from your plugin. To do this, remove the following functions from `functions.php`:
+If you are not planning to extend our existing components with your own settings, then you should remove this metabox completely from your plugin. To do this, delete or comment out the following functions from the file `functions.php`:
 
 <pre>
 MYPLUGIN_bp_admin_setting_general_register_fields
