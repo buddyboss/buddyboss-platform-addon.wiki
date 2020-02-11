@@ -7,16 +7,22 @@ When you activate the plugin, you will find two new settings areas in the BuddyB
 
 ## Integrations Settings Tab
 
+### Tab Name and Slug
+
 In the WordPress dashboard, navigate to BuddyBoss > Integrations > Add-on. This is an entirely new Integrations tab added by this plugin. You can use this to add your own primary set of options for your integration.
 
 ![](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki-integration-settings.jpg)
 
-To change the name of the tab, you can open the file `/integration/buddyboss-integration.php` and then change the tab slug 'bp-addon' and the tab title 'Add-on' from these two lines of code:
+To change the name of the tab, you can open the file `/integration/buddyboss-integration.php` and then change the tab slug 'my-plugin' and the tab title 'Add-on' from these two lines of code:
 
 <pre>
 'add-on',
 __( 'Add-on', 'buddyboss-platform-addon' ),
 </pre>
+
+Note that there is a 'Settings' link /wp-admin/plugins.php under the name of your plugin, which links to its Integrations tab. After changing the above function, this link will break. You will need to edit the text `add-on` from the link `admin.php?page=bp-integrations&tab=bp-add-on` in the file `/integration/buddyboss-integration.php` to fix this.
+
+### Tab Options
 
 Then, you can start modifying the options in the settings by editing the file `functions.php`.
 
