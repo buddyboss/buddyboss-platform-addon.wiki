@@ -38,9 +38,10 @@ buddyboss-platform-addon.php
 You will need to have unique function and class names to match your plugin. We have made this easy for you by adding the prefix `MYPLUGIN_` in every instance that needs to be changed. You can just copy/paste a new prefix over all of these instances and you should be done. You can find all instances in the following PHP files:
 
 <pre>
-buddyboss-addon-admin-setting.php
 buddyboss-platform-addon.php
 functions.php
+/integration/buddyboss-addon-integration-tab.php
+/integration/buddyboss-integration.php
 </pre>
 
 You will also need to replace the class names including `MYPLUGIN_` in the following CSS file:
