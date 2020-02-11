@@ -42,7 +42,7 @@ In the WordPress dashboard, navigate to BuddyBoss > Settings > General. Scroll t
 ![](https://github.com/buddyboss/buddyboss-platform-addon/raw/master/.github/addon-wiki-component-settings.jpg)
 
 The functions that create this metabox can be found in the file `functions.php`.
-You will see that we are hooking into the General settings area with the following hook:
+You will see that we are hooking into the General Settings area with the following hook:
 <pre>
 bp_admin_setting_general_register_fields
 </pre>
